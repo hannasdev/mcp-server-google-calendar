@@ -1,0 +1,21 @@
+{
+  "name": "mcp-server-google-calendar",
+  "version": "1.0.0",
+  "description": "Minimal Google Calendar MCP server — stateless HTTP, purpose-built for AI assistant access.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "node --check index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "google-auth-library": "^9.15.1",
+    "googleapis": "^144.0.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
